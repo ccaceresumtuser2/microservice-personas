@@ -30,10 +30,10 @@ public class PersonaDataAdapter implements PersonaPortOut{
         personas.add(new Persona(14L, "Daniela", "Silva", 19));
         personas.add(new Persona(15L, "Ricardo", "Mendoza", 28));
         personas.add(new Persona(16L, "Paula", "Cruz", 11));
-        personas.add(new Persona(17L, "Hugo", "Navarro", 45));
+        personas.add(new Persona(17L, "Hugo", "Navarro", 5));
         personas.add(new Persona(18L, "Natalia", "Reyes", 10));
-        personas.add(new Persona(19L, "Esteban", "Gutierrez", 60));
-        personas.add(new Persona(20L, "Isabella", "Pineda", 28));
+        personas.add(new Persona(19L, "Esteban", "Gutierrez", 5));
+        personas.add(new Persona(20L, "Isabella", "Pineda", 5));
 		return personas;
 	}
 }
